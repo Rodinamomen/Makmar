@@ -12,8 +12,10 @@ fun MakamarTheme(
     content: @Composable () -> Unit,
 ) {
     val colors = if (darkTheme) MakamarColorsDark else MakamarColorsLight
+    val typography = MakamarTypography
     CompositionLocalProvider(
         LocalMakamarColors provides colors,
+        LocalMakamarTypography provides typography
     ) {
         content()
     }
